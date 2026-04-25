@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:padding="20dp">
+
+    <!-- PENDING -->
+    <TextView
+        android:id="@+id/tvPending"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="GatePass Pending — Waiting for Faculty Approval…"
+        android:textSize="18sp"
+        android:textColor="#FFA500"
+        android:textStyle="bold"
+        android:layout_centerInParent="true"
+        android:visibility="gone"/>
+
+    <!-- REJECTED -->
+    <TextView
+        android:id="@+id/tvRejected"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="GATEPASS REJECTED"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#FF0000"
+        android:layout_centerInParent="true"
+        android:visibility="gone"/>
+
+    <!-- APPROVED SECTION -->
+    <ScrollView
+        android:id="@+id/layoutApproved"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal">
+
+            <!-- MVSR LOGO -->
+            <ImageView
+                android:id="@+id/ivCollegeLogo"
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:src="@drawable/mvsr_logo"
+                android:layout_marginTop="25dp"/>
+
+            <!-- College Name -->
+            <TextView
+                android:id="@+id/tvCollegeName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="MVSR ENGINEERING COLLEGE"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="25dp" />
+
+            <!-- APPROVED TEXT -->
+            <TextView
+                android:id="@+id/tvApprovedText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="APPROVED"
+                android:textColor="#008000"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="25dp" />
+
+            <!-- INFO BOX -->
+            <LinearLayout
+                android:id="@+id/layoutInfo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="20dp"
+                android:background="#EEEEEE"
+                android:elevation="3dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Name:"
+                    android:textSize="18sp"
+                    android:layout_marginBottom="10dp" />
+
+                <TextView
+                    android:id="@+id/tvRoll"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Roll:"
+                    android:textSize="18sp"
+                    android:layout_marginBottom="10dp" />
+
+                <TextView
+                    android:id="@+id/tvReason"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Reason:"
+                    android:textSize="18sp"
+                    android:layout_marginBottom="10dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+</RelativeLayout>

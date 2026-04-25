@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="#FFFFFF">
+
+    <!-- Watermark logo -->
+    <ImageView
+        android:id="@+id/bgDashboardLogo"
+        android:layout_width="260dp"
+        android:layout_height="260dp"
+        android:src="@drawable/mvsr_logo"
+        android:alpha="0.07"
+        android:scaleType="centerInside"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Dashboard Card -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/studentCard"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#FFFFFF"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="10dp"
+        android:layout_margin="16dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- Logo -->
+            <ImageView
+                android:id="@+id/ivStudentLogo"
+                android:layout_width="90dp"
+                android:layout_height="90dp"
+                android:src="@drawable/mvsr_logo"
+                android:layout_gravity="center"
+                android:scaleType="centerInside" />
+
+            <TextView
+                android:id="@+id/tvWelcome"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Welcome, Student!"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_gravity="center"
+                android:layout_marginTop="12dp"/>
+
+            <!-- Register Vehicle -->
+            <Button
+                android:id="@+id/btnRegisterVehicle"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Register Vehicle"
+                android:background="#000000"
+                android:textColor="#FFFFFF"
+                android:layout_marginTop="20dp" />
+
+            <!-- Generate Gate Pass -->
+            <Button
+                android:id="@+id/btnGatePass"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Request Gate Pass"
+                android:background="#000000"
+                android:textColor="#FFFFFF"
+                android:layout_marginTop="12dp" />
+
+            <!-- ⭐ NEW BUTTON: Gatepass Status -->
+            <Button
+                android:id="@+id/btnGatepassStatus"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Gatepass Status"
+                android:background="#000000"
+                android:textColor="#FFFFFF"
+                android:layout_marginTop="12dp" />
+
+            <!-- Visit History -->
+            <Button
+                android:id="@+id/btnHistory"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Visit History"
+                android:background="#000000"
+                android:textColor="#FFFFFF"
+                android:layout_marginTop="12dp" />
+
+            <!-- Logout -->
+            <Button
+                android:id="@+id/btnLogout"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Logout"
+                android:background="#FF0000"
+                android:textColor="#FFFFFF"
+                android:layout_marginTop="20dp" />
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

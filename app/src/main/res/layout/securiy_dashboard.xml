@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:background="#FFFFFF">
+
+    <!-- WATERMARK -->
+    <ImageView
+        android:layout_width="240dp"
+        android:layout_height="240dp"
+        android:src="@drawable/mvsr_logo"
+        android:alpha="0.06"
+        android:scaleType="centerInside"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- MAIN CARD -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardMain"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="10dp"
+        android:layout_margin="16dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- TITLE -->
+            <TextView
+                android:id="@+id/tvTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Security Dashboard"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_gravity="center"/>
+
+            <!-- SCAN BUTTON -->
+            <Button
+                android:id="@+id/btnScanQR"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="SCAN QR"
+                android:background="#000000"
+                android:textColor="#FFFFFF"
+                android:layout_marginTop="16dp"/>
+
+            <!-- SCANNED VEHICLE NO -->
+            <TextView
+                android:id="@+id/tvScannedNumber"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Scanned: ---"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:layout_marginTop="12dp"/>
+
+            <!-- ACTION BUTTONS -->
+            <Button
+                android:id="@+id/btnAllow"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="ALLOW"
+                android:background="#008000"
+                android:textColor="#FFFFFF"
+                android:layout_marginTop="12dp"/>
+
+            <Button
+                android:id="@+id/btnExit"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="EXIT"
+                android:background="#1565C0"
+                android:textColor="#FFFFFF"
+                android:layout_marginTop="8dp"/>
+
+            <Button
+                android:id="@+id/btnDeny"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="DENY"
+                android:background="#D32F2F"
+                android:textColor="#FFFFFF"
+                android:layout_marginTop="8dp"/>
+
+            <!-- SEARCH -->
+            <EditText
+                android:id="@+id/etSearch"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:hint="Search vehicle / roll / name"
+                android:background="@drawable/edit_text_bg"
+                android:padding="12dp"
+                android:layout_marginTop="20dp"/>
+
+            <!-- FILTER BUTTONS -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="10dp">
+
+                <Button
+                    android:id="@+id/btnAll"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="44dp"
+                    android:text="ALL"/>
+
+                <Button
+                    android:id="@+id/btnInside"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="44dp"
+                    android:layout_marginStart="10dp"
+                    android:text="INSIDE"/>
+            </LinearLayout>
+
+            <!-- VEHICLE LIST -->
+            <ListView
+                android:id="@+id/listVehicles"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:layout_marginTop="12dp"/>
+
+            <!-- LOGOUT -->
+            <Button
+                android:id="@+id/btnLogout"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="LOGOUT"
+                android:background="#444444"
+                android:textColor="#FFFFFF"
+                android:layout_marginTop="12dp"/>
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

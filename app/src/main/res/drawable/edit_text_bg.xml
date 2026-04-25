@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Border Color -->
+    <stroke
+        android:width="2dp"
+        android:color="#BDBDBD" />
+
+    <!-- Background Color -->
+    <solid android:color="#FFFFFF"/>
+
+    <!-- Rounded Corners -->
+    <corners android:radius="10dp"/>
+
+    <!-- Padding Inside -->
+    <padding
+        android:left="8dp"
+        android:top="8dp"
+        android:right="8dp"
+        android:bottom="8dp"/>
+</shape>

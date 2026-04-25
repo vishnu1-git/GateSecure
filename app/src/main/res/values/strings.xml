@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">GateSecure</string>
+
+    <string-array name="roles_array">
+        <item>Student</item>
+        <item>Security</item>
+        <item>Faculty</item>
+
+    </string-array>
+
+</resources>

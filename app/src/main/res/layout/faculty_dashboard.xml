@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <!-- TITLE -->
+    <TextView
+        android:id="@+id/tvFacultyTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Faculty Dashboard"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:layout_gravity="center_horizontal" />
+
+    <!-- TABS -->
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:weightSum="2"
+        android:layout_marginTop="12dp">
+
+        <Button
+            android:id="@+id/btnTabVehicles"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="44dp"
+            android:text="Inside Students" />
+
+        <Button
+            android:id="@+id/btnTabGatepass"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="44dp"
+            android:text="GatePass"
+            android:layout_marginStart="8dp" />
+    </LinearLayout>
+
+    <!-- MAIN CONTENT -->
+    <FrameLayout
+        android:id="@+id/frameContent"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="12dp">
+
+        <!-- VEHICLE SECTION (INSIDE STUDENTS) -->
+        <LinearLayout
+            android:id="@+id/layoutVehicles"
+            android:orientation="vertical"
+            android:visibility="visible"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <!-- SEARCH FIELD -->
+            <EditText
+                android:id="@+id/etSearchFaculty"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:hint="Search name / roll / branch / section"
+                android:padding="12dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Count -->
+            <TextView
+                android:id="@+id/tvCount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0 inside"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Inside Students list -->
+            <ListView
+                android:id="@+id/listFaculty"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:dividerHeight="8dp" />
+        </LinearLayout>
+
+        <!-- GATEPASS SECTION -->
+        <LinearLayout
+            android:id="@+id/layoutGatepass"
+            android:visibility="gone"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:id="@+id/tvGPCount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0 pending requests"
+                android:layout_marginTop="8dp"
+                android:textSize="16sp" />
+
+            <ListView
+                android:id="@+id/listGatepassRequests"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:dividerHeight="8dp" />
+        </LinearLayout>
+
+    </FrameLayout>
+
+    <!-- BOTTOM LOGOUT BAR -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:padding="10dp"
+        android:background="#EEEEEE">
+
+        <Button
+            android:id="@+id/btnLogoutFaculty"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:text="Logout"
+            android:background="#444444"
+            android:textColor="#FFFFFF" />
+    </LinearLayout>
+
+</LinearLayout>
